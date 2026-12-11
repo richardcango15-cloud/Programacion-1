@@ -1,6 +1,13 @@
 ###Actrividad Integradora 1###
 # --- DATOS DEL EMPLEADO ---
-nombre = input("Nombre del empleado: ")
+# VALIDACION QUE EL NOMBRE DEL EMPLEADO SEA SOLO TEXTO
+while True:
+    nombre = input("Ingrese el Nombre del empleado: ").strip().title()
+    if nombre.replace(" ", "").isalpha():
+        break
+    else:
+         print("El nombre solo debe contener letras. Intente nuevamente.")
+
 cedula = input("Número de cédula: ")
 
 # --- VALIDACIÓN DE CÉDULA ---
@@ -23,7 +30,14 @@ if not valida:
     input("Presiona Enter para salir...")
     exit()
 
-cargo = input("Cargo: ")
+# VALIDACION QUE EL CARGO DEL EMPLEADO SEA SOLO TEXTO
+while True:
+    cargo = input("Ingrese el Cargo del empleado: ").strip().title()
+    if cargo.replace(" ", "").isalpha():
+        break
+    else:
+         print("El cargo solo debe contener letras. Intente nuevamente.")
+
 
 # --- VALIDACIÓN DE NÚMEROS ---
 while True:
