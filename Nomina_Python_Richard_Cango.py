@@ -8,7 +8,7 @@ while True:
     else:
          print("El nombre solo debe contener letras. Intente nuevamente.")
 
-cedula = input("Número de cédula: ")
+cedula = input("Ingrese el número de cédula sin guion: ").strip()
 
 # --- VALIDACIÓN DE CÉDULA ---
 valida = False
@@ -29,6 +29,8 @@ if not valida:
     print("Cédula inválida.")
     input("Presiona Enter para salir...")
     exit()
+else:
+    print("Cédula válida")
 
 # VALIDACION QUE EL CARGO DEL EMPLEADO SEA SOLO TEXTO
 while True:
