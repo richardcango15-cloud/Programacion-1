@@ -35,7 +35,7 @@ python3 Nomina_Python_Richard_Cango.py
 
 ## Ejemplo de recibo
 
-
+![Recibo generado](captura_recibo.png)
 
 ## Mejoras de colaboradores
 
