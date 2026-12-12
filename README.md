@@ -35,13 +35,15 @@ python3 Nomina_Python_Richard_Cango.py
 
 ## Ejemplo de recibo
 
-![Recibo generado](captura_recibo.png)
+
 
 ## Mejoras de colaboradores
 
 | Colaborador | Usuario de GitHub | Mejora realizada | Commit |
 | :--- | :--- | :--- | :--- |
-| Nombre del compañero 1 | usuario1 | Descripción de la mejora 1 | [Ver commit](PEGAR_ENLACE_AQUI_1) |
-| Nombre del compañero 2 | usuario2 | Descripción de la mejora 2 | [Ver commit](PEGAR_ENLACE_AQUI_2) |
-| Nombre del compañero 3 | usuario3 | Descripción de la mejora 3 | [Ver commit](PEGAR_ENLACE_AQUI_3) |
+| Dario Francisco Ibañez Velastegui | darioibanez | Agrega validación de texto en nombre y cargo para permitir solo letras | [Ver commit](https://github.com) |
+| Por asignar | - | Pendiente | - |
+| Por asignar | - | Pendiente | - |
+
+
 
