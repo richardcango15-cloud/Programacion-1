@@ -74,7 +74,8 @@ while True:
 aporte_iess = total_ingresos * 0.0945
 total_descuentos = aporte_iess + anticipos
 sueldo_neto = total_ingresos - total_descuentos
-
+# Mejora: calculo referencial del fondo de reserva (8.33%)
+fondo_reserva = total_ingresos * 0.0833
 # --- CLASIFICACIÓN ---
 if sueldo_neto < 500:
     rango = "Rango bajo"
@@ -98,6 +99,7 @@ Anticipos: $ {anticipos:.2f}
 Total descuentos: $ {total_descuentos:.2f}
 Sueldo neto: $ {sueldo_neto:.2f}
 Rango: {rango}
+Fondo de reserva (ref.): $ {fondo_reserva:.2f}
 """
 
 print(recibo)
