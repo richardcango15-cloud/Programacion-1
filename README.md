@@ -41,8 +41,8 @@ python3 Nomina_Python_Richard_Cango.py
 
 | Colaborador | Usuario de GitHub | Mejora realizada | Commit |
 | :--- | :--- | :--- | :--- |
-| Dario Francisco Ibañez Velastegui | @darioibanez | Agrega validación de texto en nombre y cargo para permitir solo letras | [Ver commit](https://github.com) |
-| ricampoverde-cmd | @ricampoverde-cmd | Agrega cálculo referencial de fondo de reserva (8.33%) en el recibo | [Ver commit](https://github.com) |
+| Dario Francisco Ibañez Velastegui | @darioibanez | Agrega validación de texto en nombre y cargo para permitir solo letras | [Ver commit](https://github.com/richardcango15-cloud/Programacion-1/commit/ee4798192bbb07b58e7151023d92405ffe23c72c) |
+| ricampoverde-cmd | @ricampoverde-cmd | Agrega cálculo referencial de fondo de reserva (8.33%) en el recibo | [Ver commit](https://github.com/richardcango15-cloud/Programacion-1/commit/3f3a6d95b84b6f8d7530b61c221cb4af10ded0e6) |
 | Por asignar | - | Pendiente | - |
 
 
